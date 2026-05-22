@@ -1,0 +1,20 @@
+{
+  "name": "harmonyos-doc-lookup",
+  "version": "0.1.0",
+  "description": "HarmonyOS documentation knowledge base lookup skill",
+  "type": "module",
+  "scripts": {
+    "update": "npx tsx scripts/update-all.ts",
+    "check-deps": "bash scripts/check-deps.sh",
+    "self-test": "bash scripts/self-test.sh"
+  },
+  "dependencies": {
+    "turndown": "^7.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/turndown": "^5.0.4",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
